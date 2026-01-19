@@ -9,7 +9,7 @@ async function bootstrap() {
 
   try {
     // Start the server
-    server = app.listen(config.port, () => {
+    server = app.listen(config.port, async () => {
       console.log(`🚀 Server is running on http://localhost:${config.port}`);
     });
 
